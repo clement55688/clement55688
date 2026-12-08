@@ -4,7 +4,7 @@
 
 I'm a full-stack engineer with 5 years of shipping React/Next.js and Python/FastAPI products, from Department of Defense planning platforms to **LiftDice**, the iOS fitness platform I'm building now. I work on cloud-native systems, microservices, CI/CD and multi-agent AI development workflows. I'm based in San Jose, CA, and open to full-stack roles (remote, SF Bay Area or Los Angeles).
 
-[Portfolio](https://clement-portfolio.a2040404.workers.dev/) · [Play my arcade](https://hoof-game.a2040404.workers.dev/)
+[Portfolio](https://clement-portfolio.a2040404.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/clin0801/) · [Email](mailto:clementlin234@gmail.com) · [Play my arcade](https://hoof-game.a2040404.workers.dev/)
 
 ---
 
@@ -77,4 +77,8 @@ Practice repos: [react-library-oa-practice](https://github.com/clement55688/reac
 
 ## Get in touch
 
-The best way to reach me is through my [portfolio](https://clement-portfolio.a2040404.workers.dev/). I'm happy to give a live demo of LiftDice or WhereTo.
+- **Email:** [clementlin234@gmail.com](mailto:clementlin234@gmail.com)
+- **LinkedIn:** [linkedin.com/in/clin0801](https://www.linkedin.com/in/clin0801/)
+- **Portfolio:** [clement-portfolio.a2040404.workers.dev](https://clement-portfolio.a2040404.workers.dev/)
+
+I'm happy to give a live demo of LiftDice or WhereTo.
